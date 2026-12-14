@@ -12,7 +12,7 @@
 |---|---|
 | Lại Đỗ Minh Quân | [@MinhQuan1411](https://github.com/MinhQuan1411) |
 | Hồ Ấn Triệu | [@HoAnTrieu](https://github.com/HoAnTrieu) |
-| Nguyễn Vũ Thanh | [@JustStarbon112](https://github.com/JustStarbon112) |
+| Nguyễn Vũ Thanh | [@Nguyenvuthanh151](https://github.com/Nguyenvuthanh151) |
 
 Repo gốc: [HoAnTrieu/Object-Dimension-Measurement-System](https://github.com/HoAnTrieu/Object-Dimension-Measurement-System). Repo này giữ nguyên lịch sử commit của bản gốc và bổ sung tài liệu. README tiếng Anh cũ nằm ở [`README_EN.md`](README_EN.md).
 
